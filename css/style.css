@@ -1096,6 +1096,18 @@ p {
   aspect-ratio: 16 / 9;
 }
 
+.hero-photo {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.hero-photo img {
+  aspect-ratio: 960 / 357;
+  height: auto;
+  object-fit: contain;
+}
+
 /* ---------- Danh sách gạch đầu dòng ---------- */
 
 .checks {
