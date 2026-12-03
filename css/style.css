@@ -1108,6 +1108,20 @@ p {
   object-fit: contain;
 }
 
+.hero__art {
+  position: relative;
+  display: block;
+  min-height: auto;
+}
+
+.hero__art .answer-card {
+  position: relative;
+  left: 16px;
+  bottom: auto;
+  margin-top: -28px;
+  z-index: 3;
+}
+
 /* ---------- Danh sách gạch đầu dòng ---------- */
 
 .checks {
