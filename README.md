@@ -1,6 +1,6 @@
 # Mực Đỏ — web bán đề thi
 
-Site bán bộ đề thi lớp 6–12 cho 10 môn. Frontend tĩnh chạy trên GitHub Pages, dữ liệu và đăng nhập nằm trong Supabase. Không có máy chủ riêng, không dùng ví điện tử: người dùng nạp số dư bằng mã do quản trị viên cấp, rồi mua đề bằng số dư.
+Site bán bộ đề thi lớp 6–9 cho 10 môn. Frontend tĩnh chạy trên GitHub Pages, dữ liệu và đăng nhập nằm trong Supabase. Không có máy chủ riêng, không dùng ví điện tử: người dùng nạp số dư bằng mã do quản trị viên cấp, rồi mua đề bằng số dư.
 
 - Kho đề bắt đầu **trống**. Không còn đề mẫu, không có nội dung đề giả trong mã nguồn.
 - Quản trị viên tự đăng ký tài khoản trên web, sau đó được cấp quyền bằng một câu SQL.
@@ -27,7 +27,7 @@ Trình duyệt (GitHub Pages)
 ```
 web-ban-de-thi/
 ├─ index.html                 trang chủ
-├─ shop.html                  kho đề, lọc 10 môn / lớp 6–12
+├─ shop.html                  kho đề, lọc 10 môn / lớp 6–9
 ├─ de-thi.html?id=...         chi tiết đề, mua, tải PDF
 ├─ gio-hang.html              giỏ hàng (mỗi đề một lần)
 ├─ thanh-toan.html            thanh toán bằng số dư
@@ -39,7 +39,7 @@ web-ban-de-thi/
 ├─ chinh-sach.html            chính sách, điều khoản
 ├─ css/style.css              toàn bộ giao diện, responsive, theme tối
 ├─ js/config.js               URL + anon key Supabase (cần điền)
-├─ js/data.js                 10 môn, khối 6–12
+├─ js/data.js                 10 môn, khối 6–9
 ├─ js/app.js                  auth, giỏ hàng, mua, nạp, tài khoản, 2FA
 ├─ js/admin.js                bảng quản trị
 ├─ images/                    ảnh local
