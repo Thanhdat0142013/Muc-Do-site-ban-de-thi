@@ -1147,7 +1147,7 @@
     }
 
     /* 2FA */
-    var mfaBox = $("[data-mfa]");
+var mfaBox = $("[data-mfa]");
     var mfaEnroll = $("[data-mfa-enroll]");
     var mfaSetup = $("[data-mfa-setup]");
     var mfaStatus = $("[data-mfa-status]");
@@ -1192,7 +1192,15 @@
             mfaSetup.hidden = false;
             var qr = $("[data-mfa-qr]");
             var secret = $("[data-mfa-secret]");
-            if (qr) qr.innerHTML = '<img src="' + enroll.data.totp.qr_code + '" alt="Mã QR để thêm tài khoản vào ứng dụng xác thực" width="180" height="180">';
+            if (qr) {
+              qr.innerHTML = "";
+              var img = document.createElement("img");
+              img.src = enroll.data.totp.qr_code;
+              img.alt = "Mã QR để thêm tài khoản vào ứng dụng xác thực";
+              img.width = 180;
+              img.height = 180;
+              qr.appendChild(img);
+            }
             if (secret) secret.textContent = enroll.data.totp.secret;
           }
           mfaStatus.textContent = "Quét mã QR rồi nhập mã 6 số để hoàn tất.";
