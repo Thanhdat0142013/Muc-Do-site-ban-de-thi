@@ -5,8 +5,8 @@
    - TUYỆT ĐỐI không đặt service_role key ở đây.
    ========================================================= */
 window.MUCDO_CONFIG = {
-  SUPABASE_URL: "https://loebzpdgteoedoevqxgd.supabase.co",
-  SUPABASE_ANON_KEY: "sb_publishable_XN6VbWJYLvc5xHcn-uxr0Q_ML7qnqrg",
+  SUPABASE_URL: "https://lhuthjpvejelrkvoeaux.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_OSWqyLDMvQYUOnGZG8mffw_2NBag-wM",
   SITE_NAME: "Mực Đỏ",
   SUPPORT_EMAIL: "Thanhdat01404@gmail.com"
 };
