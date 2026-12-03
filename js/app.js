@@ -1184,6 +1184,18 @@ var mfaBox = $("[data-mfa]");
         var start = $("[data-mfa-start]", mfaBox);
         if (start) start.addEventListener("click", async function () {
           setBusy(start, true);
+
+          // Gỡ factor totp chưa xác thực (unverified) còn sót trước khi tạo mới
+          var current = await sb.auth.mfa.listFactors();
+          if (!current.error && current.data && Array.isArray(current.data.all)) {
+            var staleFactors = current.data.all.filter(function (f) {
+              return f.factor_type === "totp" && f.status !== "verified";
+            });
+            for (var i = 0; i < staleFactors.length; i++) {
+              await sb.auth.mfa.unenroll({ factorId: staleFactors[i].id });
+            }
+          }
+
           var enroll = await sb.auth.mfa.enroll({ factorType: "totp", friendlyName: "Mực Đỏ" });
           setBusy(start, false);
           if (enroll.error) { mfaStatus.textContent = errorText(enroll.error, "Chưa tạo được 2FA."); return; }
